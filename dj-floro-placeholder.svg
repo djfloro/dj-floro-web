@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1100" role="img" aria-labelledby="title desc">
+  <title id="title">Imagen provisional de DJ Floro</title><desc id="desc">Fondo oscuro con ondas de sonido y el texto DJ FLORO. Sustituye por assets/dj-floro.jpg.</desc>
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#19191e"/><stop offset="1" stop-color="#08080a"/></linearGradient><radialGradient id="r"><stop stop-color="#d8ff3f" stop-opacity=".2"/><stop offset="1" stop-color="#d8ff3f" stop-opacity="0"/></radialGradient></defs>
+  <rect width="900" height="1100" fill="url(#g)"/><circle cx="450" cy="400" r="430" fill="url(#r)"/>
+  <g fill="none" stroke="#d8ff3f" stroke-opacity=".32" stroke-width="2"><circle cx="450" cy="430" r="120"/><circle cx="450" cy="430" r="175"/><circle cx="450" cy="430" r="230"/><circle cx="450" cy="430" r="285"/></g>
+  <g fill="#d8ff3f" opacity=".8"><rect x="196" y="415" width="8" height="30" rx="4"/><rect x="225" y="385" width="8" height="90" rx="4"/><rect x="254" y="360" width="8" height="140" rx="4"/><rect x="638" y="360" width="8" height="140" rx="4"/><rect x="667" y="385" width="8" height="90" rx="4"/><rect x="696" y="415" width="8" height="30" rx="4"/></g>
+  <text x="450" y="810" text-anchor="middle" fill="#f7f5f2" font-family="Arial,sans-serif" font-size="70" font-weight="700" letter-spacing="10">DJ FLORO</text>
+  <text x="450" y="865" text-anchor="middle" fill="#a19da4" font-family="Arial,sans-serif" font-size="20" letter-spacing="7">TU FOTO AQUÍ</text>
+</svg>
